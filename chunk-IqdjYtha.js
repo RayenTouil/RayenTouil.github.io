@@ -1,0 +1,1 @@
+function i(r,t){if(r.valid||!(r.touched||t))return``;let e=r.errors??{};return e.required?`Ce champ est obligatoire.`:e.pattern||e.email?`Saisis une adresse e-mail valide (ex. : toi@supcom.tn).`:e.minlength?`Au moins ${e.minlength.requiredLength} caract\xE8res.`:e.maxlength?`${e.maxlength.requiredLength} caract\xE8res maximum.`:`Valeur invalide.`}export{i as t};
